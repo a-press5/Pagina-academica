@@ -1,0 +1,278 @@
+body{
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+}
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    vertical-align: baseline;
+}
+
+.header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 63px;
+    background: #171717;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    margin-right: 10px;
+
+}
+
+.logo {
+    margin-left: 30px;
+}
+
+
+
+
+.logo a {
+    text-decoration: none;
+    color: #ffffff;
+    text-transform: uppercase;
+    font-size: 20px;
+
+}
+
+.navbar a {
+    display: block;
+    padding: 20px 20px;
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 20px;
+}
+
+.navbar a:hover {
+    background: #3f3f3f;
+    
+}
+
+.header {
+    height: 60vh !important;
+    background: url("imagenes/rosa\ oscuro.jpg") no-repeat center;
+    background-size: cover;
+}
+
+.title {
+    margin-bottom: 40px;
+    font-size: 60px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+p {
+    margin-bottom: 40px;
+    font-size: 18px;
+    color: #ffffff;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 40px;
+    border: 2px solid #9c27b0;
+    color: #ffffff;
+    text-decoration: none;
+    background: #9c27b0;
+}
+
+.btn:hover {
+    background: none;
+    color: #9c27b0;
+}
+
+.btn-home {
+    display: flex;
+}
+.btn-home a {
+    margin: 0 10px;
+}
+
+.content {
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.sau {
+    padding: 40px;
+    background: #1f1d1d;
+}
+
+.box-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    text-align: center;
+
+}
+
+.box-container .box {
+    height: 18rem;
+    width: 17rem;
+    background: #101010;
+    text-align: center;
+    border-radius: 1rem;
+    box-shadow: 0 3rem 5rem rgba(0, 0, 0, 0.5);
+    margin: 2rem;
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.box-container .box i {
+    font-size: 3rem;
+    color: #ffffff;
+    height: 3rem;
+    width: 3rem;
+    border-radius: 50%;
+    background: #9c27b0;
+    margin: 1rem auto;
+}
+
+.box-container .box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+}
+
+.box-container .box h3 {
+    font-size: 20px;
+    color:#9c27b0;
+}
+
+.box-container .box p {
+    font-size: 18px;
+    color: #ffffff;
+    padding: 0 1rem;
+}
+
+.about {
+    padding: 80px 40px;
+    background: #1f1d1d;
+    background: url("imagenes/letras\ verdes.jpg") no-repeat center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-size: cover;
+    position: relative;
+    
+
+}
+
+.about::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.about * {
+    position: relative;
+}
+
+.price {
+    padding: 40px;
+    background: #1f1d1d;
+    text-align: center;
+    
+}
+
+.contact {
+    padding: 60px;
+    background: #1f1d1d;
+    background: url("imagenes/Contactanos.jpg") no-repeat center;
+    background-size: cover;
+    position: relative;   
+}
+.contact::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+.contact * {
+    position: relative;
+}
+
+.logo a {
+    font-size: 24px;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: 2px;
+
+}
+
+
+.logo i {
+    font-size: 30px;
+    color: #9c27b0;
+}
+
+.footer {
+    padding: 20px;
+    background: #171717;
+    color: #ffffff;
+    text-align: center;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropbtn {
+    display: inline-block;
+    padding: 20px 20px;
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 20px;
+
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #1f1d1d;
+    min-width: 220px;
+    box-shadow: 0px 10px 30px 0px rgba(0,0,0,0.5);
+    z-index: 200;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.dropdown-content a {
+    color: #ffffff;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.dropdown-content a:hover {
+    background-color: #3f3f3f;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+
